@@ -1,3 +1,7 @@
+https://vi.wikipedia.org/wiki/NP-kh%C3%B3
+https://vi.wikipedia.org/wiki/NP-%C4%91%E1%BA%A7y_%C4%91%E1%BB%A7
+https://vi.wikipedia.org/wiki/NP-kh%C3%B3
+---------------
 Welcome to the Algorithm wiki!
 http://www.giaithuatlaptrinh.com/?p=99
 https://nhannguyen95.wordpress.com/2017/page/14/
